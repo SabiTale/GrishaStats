@@ -4,8 +4,8 @@
 
 **Многофункциональный трекер статистики, оверлей и социальный хаб для Valorant**
 
-[![Сайт проекта](https://shields.io)](https://grishastats.ru)
-[![Скачать](https://shields.io)](https://github.com)
+**[🌐 Официальный сайт](https://grishastats.ru)** • **[📥 Скачать последнюю версию](https://github.com)**
+
 
 </div>
 
