@@ -42,4 +42,3 @@
 ## 🔗 Ссылки
 
 * **Официальный сайт:** [grishastats.ru](https://grishastats.ru)
-* **Сообщить об ошибке / предложить идею:** [GitHub Issues](https://github.com)
