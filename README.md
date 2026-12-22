@@ -4,7 +4,7 @@
 
 **Многофункциональный трекер статистики, оверлей и социальный хаб для Valorant**
 
-**[🌐 Официальный сайт](https://grishastats.ru)** • **[📥 Скачать последнюю версию](https://github.com/SabiTale/GrishaStats/releases))**
+**[🌐 Официальный сайт](https://grishastats.ru)** • **[📥 Скачать последнюю версию](https://github.com/SabiTale/GrishaStats/releases)**
 
 
 </div>
